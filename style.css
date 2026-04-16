@@ -1,0 +1,3 @@
+.hidden { display: none; }
+.example { font-style: italic; color: #555; margin-left: 10px; }
+.container { max-width: 600px; margin: 50px auto; font-family: sans-serif; }
